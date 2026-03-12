@@ -1,0 +1,93 @@
+.container {
+    height: 100vh; /* full screen hero */
+    background-image: url('https://wallpaperaccess.com/full/1566048.jpg');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+h1 {
+    font-size: 300px;
+    margin: 0;
+    color: blue;
+}
+
+a {
+    margin: 0;
+    font-size: 100px;
+}
+p {
+    margin: 0;
+    font-size: 100px;
+}
+h2 {
+    margin: 0;
+    font-size: 200px;
+}
+
+ul {
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: #333;
+}
+
+li {
+float: left;
+}
+
+li a {
+color: white;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+li a:hover {
+background-color: #111;
+}
+ .box {
+    height: 100vh; /* full screen hero */
+    background-image: url('https://as1.ftcdn.net/v2/jpg/03/15/46/78/1000_F_315467886_03HCgmDas6ZOueqRtY4juFM6iIc6sYLi.jpg');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+h4 {
+    margin: 0;
+    font-size: 300px;
+}
+
+.nav-bar {
+color: gray;
+position: fixed;
+}
+ .ice  {
+    height: 100vh; /* full screen hero */
+    background-image: url('https://tse3.mm.bing.net/th/id/OIP.rTmYXYE4qWY8sIur6CMS5QHaES?rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
